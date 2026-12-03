@@ -26,6 +26,8 @@ https://palm-e.github.io/#demo （Google PALM-E具身人工智能）
 https://imagebind.metademolab.com/ (多模态场景AI)  
 https://github.com/Hannibal046/Awesome-LLM （大型语言模型的精选列表）  
 https://github.com/GT-RIPL/Awesome-LLM-Robotics （机器人控制语言模型） 
+
+https://github.com/fendouai/awesome-embodied-ai （具身智能资源列表，包含 VLA 模型、仿真工具、数据集与评测基准）
   
 # Image & Videos Generator
 https://github.com/hua1995116/awesome-ai-painting （AI绘画资料合集）  
